@@ -274,3 +274,6 @@
 [submodule "lego"]
 	path = lego
 	url = https://github.com/icalvete/puppet-lego.git
+[submodule "augmented_brain"]
+	path = augmented_brain
+	url = https://github.com/icalvete/puppet-augmented_brain.git
