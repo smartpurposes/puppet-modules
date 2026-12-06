@@ -280,3 +280,6 @@
 [submodule "sway"]
 	path = sway
 	url = https://github.com/icalvete/puppet-sway.git
+[submodule "labwc"]
+	path = labwc
+	url = https://github.com/icalvete/puppet-labwc.git
