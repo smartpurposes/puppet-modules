@@ -120,7 +120,7 @@
 	url = https://github.com/richardc/puppet-datacat.git
 [submodule "apt"]
 	path = apt
-	url = https://github.com/puppetlabs/puppetlabs-apt.git
+	url = https://github.com/icalvete/puppetlabs-apt.git
 [submodule "java"]
 	path = java
 	url = https://github.com/puppetlabs/puppetlabs-java.git
